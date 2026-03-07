@@ -1,15 +1,14 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import ogImage from "@assets/ogImage.jpg";
 
 export default function Hero() {
   return (
     <section className="relative min-h-[90vh] flex items-center justify-center pt-20 overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <img 
-          src={ogImage} 
-          alt="Modern Architecture & Design" 
+        <img
+          src="/ogImage.jpg"
+          alt="Modern Architecture & Design"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-background/85 backdrop-blur-[2px]"></div>
@@ -24,7 +23,7 @@ export default function Hero() {
             </div>
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-foreground leading-[1.1] mb-6">
               Design Meets <br />
-              <span className="text-foreground/70">Innovation. <br/>Build Better Spaces.</span>
+              <span className="text-foreground/70">Innovation. <br />Build Better Spaces.</span>
             </h1>
             <p className="text-lg sm:text-xl text-foreground/80 mb-8 max-w-lg leading-relaxed">
               We specialize in creating cutting-edge architectural solutions that blend functionality with contemporary aesthetics.
@@ -34,22 +33,22 @@ export default function Hero() {
                 Schedule Consultation
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
-              <Button size="lg" variant="outline" className="rounded-md text-base h-14 px-8 bg-transparent border-foreground/20 hover:bg-foreground/5">
+              <Button size="lg" variant="outline" className="rounded-md text-base h-14 px-8 bg-transparent border-foreground/20 hover:bg-foreground/5" onClick={() => document.getElementById("portfolio")?.scrollIntoView({ behavior: "smooth" })}>
                 View Our Work
               </Button>
             </div>
           </div>
-          
+
           <div className="hidden lg:block relative">
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl relative">
-              <img 
-                src={ogImage} 
-                alt="Featured Architecture Project" 
+            <div className="aspect-4/5 rounded-2xl overflow-hidden shadow-2xl relative">
+              <img
+                src="/ogImage.jpg"
+                alt="Featured Architecture Project"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 border rounded-2xl border-white/20"></div>
             </div>
-            
+
             {/* Floating review card */}
             <div className="absolute -bottom-8 -left-8 bg-background p-6 rounded-xl shadow-xl max-w-xs border border-border/50">
               <div className="flex gap-1 text-yellow-500 mb-3">

@@ -30,7 +30,7 @@ export default function About() {
             <div className="space-y-10">
               {stats.map((stat, idx) => (
                 <div key={idx} className="flex flex-col sm:flex-row gap-4 sm:gap-8 items-start sm:items-center">
-                  <div className="text-5xl sm:text-6xl font-semibold text-foreground min-w-[120px]">
+                  <div className="text-5xl sm:text-6xl font-semibold text-foreground min-w-30">
                     {stat.number}
                   </div>
                   <div>

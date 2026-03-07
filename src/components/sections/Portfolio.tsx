@@ -1,5 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import ogImage from "@assets/ogImage.jpg";
 
 export default function Portfolio() {
   const projects = [
@@ -7,7 +6,7 @@ export default function Portfolio() {
       title: "Modern Residential Tower",
       type: "Residential • Luxury Project",
       desc: "A contemporary residential tower featuring innovative design and sustainable materials. 250+ luxury units with state-of-the-art amenities.",
-      img: ogImage
+      img: "/ogImage.jpg"
     },
     {
       title: "Urban Plaza Development",
@@ -40,10 +39,10 @@ export default function Portfolio() {
           {projects.map((project, idx) => (
             <div key={idx} className={`flex flex-col gap-8 items-center ${idx % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'}`}>
               <div className="w-full lg:w-3/5">
-                <div className="aspect-[4/3] sm:aspect-[16/9] rounded-2xl overflow-hidden">
-                  <img 
-                    src={project.img} 
-                    alt={project.title} 
+                <div className="aspect-4/3 sm:aspect-video rounded-2xl overflow-hidden">
+                  <img
+                    src={project.img}
+                    alt={project.title}
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   />
                 </div>

@@ -1,17 +1,15 @@
-import logo from "@assets/logo.png";
-
 export default function Footer() {
   return (
     <footer className="bg-background pt-24 pb-12 border-t border-border/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="lg:col-span-1">
-            <img src={logo} alt="Fusion Architech" className="h-10 w-auto invert dark:invert-0 mb-6" />
+            <h3 className="text-xl font-bold text-foreground mb-6">Fusion Architech</h3>
             <p className="text-foreground/70 text-sm leading-relaxed max-w-xs">
               Innovative architectural solutions that blend creativity, functionality, and sustainability.
             </p>
           </div>
-          
+
           <div>
             <h4 className="font-semibold text-lg mb-6">Company</h4>
             <ul className="space-y-4">
@@ -21,7 +19,7 @@ export default function Footer() {
               <li><a href="#" className="text-foreground/70 hover:text-foreground text-sm">Contact</a></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="font-semibold text-lg mb-6">Services</h4>
             <ul className="space-y-4">
@@ -31,7 +29,7 @@ export default function Footer() {
               <li><a href="#" className="text-foreground/70 hover:text-foreground text-sm">3D Visualization</a></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="font-semibold text-lg mb-6">Get In Touch</h4>
             <ul className="space-y-4">
@@ -45,7 +43,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        
+
         <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-foreground/50">
             © {new Date().getFullYear()} Fusion Architech. All rights reserved.

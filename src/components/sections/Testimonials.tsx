@@ -31,7 +31,7 @@ export default function Testimonials() {
           {reviews.map((review, idx) => (
             <div key={idx} className="bg-background/10 rounded-2xl p-8 flex flex-col h-full relative">
               <Quote className="text-background/20 w-12 h-12 absolute top-6 right-6" />
-              <div className="mb-8 flex-grow">
+              <div className="mb-8 grow">
                 <p className="text-lg leading-relaxed text-background/90 z-10 relative">"{review.text}"</p>
               </div>
               <div className="mt-auto">
