@@ -20,7 +20,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20">
           <div className="flex-shrink-0 flex items-center">
             <Link href="/" className="flex items-center gap-2">
-              <img src={logo} alt="Tint Tone & Shade" className="h-8 w-auto invert dark:invert-0" />
+              <img src={logo} alt="Fusion Architech" className="h-8 w-auto invert dark:invert-0" />
             </Link>
           </div>
           
@@ -36,7 +36,7 @@ export default function Navbar() {
               </a>
             ))}
             <Button variant="default" className="rounded-md font-medium px-6 py-5">
-              Book Free Consultation
+              Get Started
             </Button>
           </div>
 
@@ -68,7 +68,7 @@ export default function Navbar() {
             ))}
             <div className="px-3 py-2">
               <Button className="w-full rounded-md">
-                Book Free Consultation
+                Get Started
               </Button>
             </div>
           </div>

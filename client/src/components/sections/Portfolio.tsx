@@ -4,21 +4,21 @@ import ogImage from "@assets/ogImage.jpg";
 export default function Portfolio() {
   const projects = [
     {
-      title: "Vamsee & Lavanya Residence",
-      type: "Residential • Luxury Residence",
-      desc: "This project showcases a complete interior design and execution for a luxurious 4BHK villa, spanning 3200 square feet. Designed around a contemporary theme.",
+      title: "Modern Residential Tower",
+      type: "Residential • Luxury Project",
+      desc: "A contemporary residential tower featuring innovative design and sustainable materials. 250+ luxury units with state-of-the-art amenities.",
       img: ogImage
     },
     {
-      title: "Krishna Reddy Residence",
-      type: "Residential • Apartment",
-      desc: "A complete interior design and execution for a luxurious 3 BHK apartment, spanning 2700 square feet located in Hyderabad. Designed around a contemporary theme.",
+      title: "Urban Plaza Development",
+      type: "Commercial • Mixed-Use",
+      desc: "Large-scale urban development combining retail, office, and entertainment spaces. Award-winning design that revitalized the city center.",
       img: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200"
     },
     {
-      title: "Shoeb Residence",
-      type: "Residential • Apartment",
-      desc: "Comprehensive interior design and execution for a luxurious 3BHK apartment spanning 3400 square feet. Designed around a blend of contemporary and Islamic styles.",
+      title: "Tech Campus Headquarters",
+      type: "Commercial • Office",
+      desc: "Cutting-edge corporate campus with collaborative workspaces and sustainable design principles. LEED certified architecture.",
       img: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80&w=1200"
     }
   ];

@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img 
           src={ogImage} 
-          alt="Luxury Interior Design" 
+          alt="Modern Architecture & Design" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-background/85 backdrop-blur-[2px]"></div>
@@ -20,22 +20,22 @@ export default function Hero() {
           <div className="max-w-2xl">
             <div className="inline-flex items-center rounded-full px-3 py-1 text-sm font-medium bg-secondary text-secondary-foreground mb-6">
               <span className="flex h-2 w-2 rounded-full bg-primary mr-2"></span>
-              Premium Interior Designers in Chennai & Hyderabad
+              Premium Architectural Design & Innovation
             </div>
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-foreground leading-[1.1] mb-6">
-              Your Home. <br />
-              <span className="text-foreground/70">Your Custom <br/>Interior Design.</span>
+              Design Meets <br />
+              <span className="text-foreground/70">Innovation. <br/>Build Better Spaces.</span>
             </h1>
             <p className="text-lg sm:text-xl text-foreground/80 mb-8 max-w-lg leading-relaxed">
-              We specialize in crafting luxurious, tailor-made interiors that are 100% customised to suit your lifestyle and preferences.
+              We specialize in creating cutting-edge architectural solutions that blend functionality with contemporary aesthetics.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="rounded-md text-base h-14 px-8">
-                Book Free Consultation
+                Schedule Consultation
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
               <Button size="lg" variant="outline" className="rounded-md text-base h-14 px-8 bg-transparent border-foreground/20 hover:bg-foreground/5">
-                Explore Projects
+                View Our Work
               </Button>
             </div>
           </div>
@@ -44,7 +44,7 @@ export default function Hero() {
             <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl relative">
               <img 
                 src={ogImage} 
-                alt="Featured Interior Design Project" 
+                alt="Featured Architecture Project" 
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 border rounded-2xl border-white/20"></div>
@@ -60,9 +60,9 @@ export default function Hero() {
                 ))}
               </div>
               <p className="text-sm font-medium italic text-foreground/80 leading-snug">
-                "They delivered exactly what I wanted. Both the design and execution team were great."
+                "Exceptional design thinking and flawless execution. Transformed our vision into reality."
               </p>
-              <p className="text-xs text-foreground/60 mt-3 font-semibold">- Sam Vel</p>
+              <p className="text-xs text-foreground/60 mt-3 font-semibold">- Client Testimonial</p>
             </div>
           </div>
         </div>

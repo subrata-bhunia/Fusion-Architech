@@ -3,19 +3,19 @@ import { Quote } from "lucide-react";
 export default function Testimonials() {
   const reviews = [
     {
-      name: "Raghavendra Reddy",
-      role: "Home Owner",
-      text: "I had a great experience working with Tint Tone and Shade, Hyderabad. They delivered the project well before the deadline and we received regular updates without any delays. The entire process was smooth and I would highly recommend them for anyone looking for Premium residential Interior Designers.",
+      name: "James Mitchell",
+      role: "Project Director",
+      text: "Fusion Architech's innovative approach transformed our vision into a world-class facility. Their attention to detail and design excellence was unmatched. Highly recommended.",
     },
     {
-      name: "Sravani",
-      role: "Home Owner",
-      text: "I had recently worked with TTS Hyderabad for our apartment. Devika was our lead designer and Eswar handled all the operations. The output was exactly what we visualised and we are absolutely satisfied with the work done by them. Undoubtedly they are one of the best interior design firms.",
+      name: "Sarah Chen",
+      role: "Real Estate Developer",
+      text: "Working with Fusion Architech was a game-changer. They delivered a stunning mixed-use development on time and within budget. Their team is professional and collaborative.",
     },
     {
-      name: "Anusha",
-      role: "Home Owner",
-      text: "I would like to thank the entire team at Tint Tone and Shade for transforming our apartment into a luxurious haven. Special thanks to Devika, our designer who understood our design requirements and guided us through the process. They are undoubtedly one of the best!",
+      name: "Michael Rodriguez",
+      role: "Corporate Client",
+      text: "The architectural design for our new campus exceeded all expectations. Fusion Architech created a space that truly reflects our company's values and fosters innovation.",
     }
   ];
 
@@ -24,7 +24,7 @@ export default function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-sm font-semibold tracking-widest text-background/60 uppercase mb-3">Clients' Words</h2>
-          <h3 className="text-4xl sm:text-5xl font-semibold">Reviews</h3>
+          <h3 className="text-4xl sm:text-5xl font-semibold">Client Testimonials</h3>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

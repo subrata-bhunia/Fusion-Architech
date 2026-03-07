@@ -3,23 +3,23 @@ import { ArrowRight } from "lucide-react";
 export default function Services() {
   const services = [
     {
-      title: "Residential Interior Design",
-      desc: "Tailored design services for private homes, including room makeovers and complete home transformations.",
+      title: "Architectural Design",
+      desc: "Comprehensive architectural solutions from concept to execution for residential and commercial projects.",
       img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "Space Planning",
-      desc: "Optimizing the layout of a space to improve functionality and flow.",
+      title: "Urban Planning",
+      desc: "Strategic planning and design for sustainable, vibrant urban spaces and developments.",
       img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "Design Consultation",
-      desc: "Providing professional advice on concepts, color schemes & material selection.",
+      title: "Interior Architecture",
+      desc: "Creative interior design solutions that optimize space and enhance user experience.",
       img: "https://images.unsplash.com/photo-1544457070-4cd773b4d71e?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "Custom Furniture Design",
-      desc: "Designing and creating bespoke furniture pieces that perfectly fit the your space and style.",
+      title: "3D Visualization",
+      desc: "Advanced rendering and visualization services to bring your architectural vision to life.",
       img: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&q=80&w=800"
     }
   ];
@@ -29,8 +29,8 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row justify-between items-end mb-16 gap-6">
           <div>
-            <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">What We Do</h2>
-            <h3 className="text-4xl sm:text-5xl font-semibold">Interior Design Services</h3>
+            <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Our Services</h2>
+            <h3 className="text-4xl sm:text-5xl font-semibold">Architecture & Design Services</h3>
           </div>
           <a href="#" className="inline-flex items-center text-foreground font-medium hover:text-foreground/70 transition-colors border-b border-foreground pb-1">
             View All Services <ArrowRight className="ml-2 w-4 h-4" />

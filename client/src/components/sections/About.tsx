@@ -2,9 +2,9 @@ import { Button } from "@/components/ui/button";
 
 export default function About() {
   const stats = [
-    { number: "500+", label: "Homes Transformed", desc: "We've brought dream homes to life for over 500 satisfied clients." },
-    { number: "15+", label: "Years of Expertise", desc: "We bring a wealth of knowledge and skill to every project." },
-    { number: "100%", label: "Client Satisfaction", desc: "Trusted and loved by our clients for seamless experiences and designs." },
+    { number: "200+", label: "Projects Completed", desc: "We've delivered innovative architectural solutions across residential and commercial sectors." },
+    { number: "15+", label: "Years in Design", desc: "A track record of excellence and cutting-edge design innovation." },
+    { number: "98%", label: "Client Satisfaction", desc: "Trusted by our clients for delivering beyond expectations." },
   ];
 
   return (
@@ -13,20 +13,20 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">About Us</h2>
-            <h3 className="text-4xl sm:text-5xl font-semibold mb-6">Crafting spaces that reflect who you are.</h3>
+            <h3 className="text-4xl sm:text-5xl font-semibold mb-6">Where Architecture Meets Innovation.</h3>
             <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-              At Tint Tone and Shade, we understand that your home is more than just a space—it's a reflection of who you are and the life you want to live. Recognized as one of the best interior designers offering services in Chennai and Hyderabad, we specialize in crafting luxurious, tailor-made interiors that are 100% customised to suit your lifestyle and preferences.
+              At Fusion Architech, we believe that great architecture is more than aesthetics—it's about creating spaces that inspire, function beautifully, and stand the test of time. Our team of visionary architects and designers combines cutting-edge technology with timeless design principles.
             </p>
             <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
-              Our approach ensures no space is wasted, blending beauty and practicality seamlessly. We are known for our expertise and reliable execution.
+              We specialize in creating innovative solutions that balance form and function, delivering projects that exceed expectations and transform how people live and work.
             </p>
             <Button variant="secondary" size="lg" className="rounded-md">
-              Know More About Us
+              Learn More About Us
             </Button>
           </div>
 
           <div className="bg-secondary rounded-3xl p-8 sm:p-12">
-            <h3 className="text-2xl font-semibold mb-8 border-b border-border/40 pb-4">By the numbers</h3>
+            <h3 className="text-2xl font-semibold mb-8 border-b border-border/40 pb-4">By the Numbers</h3>
             <div className="space-y-10">
               {stats.map((stat, idx) => (
                 <div key={idx} className="flex flex-col sm:flex-row gap-4 sm:gap-8 items-start sm:items-center">
