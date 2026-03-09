@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 
 export default function About() {
   const stats = [
@@ -20,9 +21,11 @@ export default function About() {
             <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
               We specialize in creating innovative solutions that balance form and function, delivering projects that exceed expectations and transform how people live and work.
             </p>
-            <Button variant="secondary" size="lg" className="rounded-md">
-              Learn More About Us
-            </Button>
+            <Link href="/about">
+              <Button variant="secondary" size="lg" className="rounded-md">
+                Learn More About Us
+              </Button>
+            </Link>
           </div>
 
           <div className="bg-secondary rounded-3xl p-8 sm:p-12">

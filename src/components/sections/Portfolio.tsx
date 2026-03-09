@@ -30,7 +30,7 @@ export default function Portfolio() {
             <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Our Portfolio</h2>
             <h3 className="text-4xl sm:text-5xl font-semibold">Featured Projects</h3>
           </div>
-          <a href="#" className="inline-flex items-center text-foreground font-medium hover:text-foreground/70 transition-colors border-b border-foreground pb-1">
+          <a href="/portfolio" className="inline-flex items-center text-foreground font-medium hover:text-foreground/70 transition-colors border-b border-foreground pb-1">
             All Projects <ArrowRight className="ml-2 w-4 h-4" />
           </a>
         </div>
@@ -53,7 +53,7 @@ export default function Portfolio() {
                 <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
                   {project.desc}
                 </p>
-                <a href="#" className="inline-flex items-center justify-center px-6 py-3 border border-border rounded-md hover:bg-secondary transition-colors w-fit font-medium">
+                <a href="/portfolio" className="inline-flex items-center justify-center px-6 py-3 border border-border rounded-md hover:bg-secondary transition-colors w-fit font-medium">
                   View Project
                 </a>
               </div>

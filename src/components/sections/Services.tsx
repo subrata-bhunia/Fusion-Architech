@@ -32,14 +32,14 @@ export default function Services() {
             <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Our Services</h2>
             <h3 className="text-4xl sm:text-5xl font-semibold">Architecture & Design Services</h3>
           </div>
-          <a href="#" className="inline-flex items-center text-foreground font-medium hover:text-foreground/70 transition-colors border-b border-foreground pb-1">
+          <a href="/services" className="inline-flex items-center text-foreground font-medium hover:text-foreground/70 transition-colors border-b border-foreground pb-1">
             View All Services <ArrowRight className="ml-2 w-4 h-4" />
           </a>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((service, idx) => (
-            <div key={idx} className="group cursor-pointer">
+            <a key={idx} href={`/services#${service.title.toLowerCase().replace(/ /g, '-').replace('3d', 'visualization')}`} className="group cursor-pointer block">
               <div className="aspect-square rounded-2xl overflow-hidden mb-6 relative">
                 <img 
                   src={service.img} 
@@ -54,7 +54,7 @@ export default function Services() {
               </div>
               <h4 className="text-xl font-semibold mb-2 group-hover:text-foreground/70 transition-colors">{service.title}</h4>
               <p className="text-foreground/70 line-clamp-2">{service.desc}</p>
-            </div>
+            </a>
           ))}
         </div>
       </div>
