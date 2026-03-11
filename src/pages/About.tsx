@@ -1,22 +1,12 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
-import { CheckCircle, Star, Handshake } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 import { usePageTitle } from "@/hooks/usePageTitle";
-import { useEffect } from "react";
 
 export default function About() {
   usePageTitle("About Us - Our Story & Team");
 
-  useEffect(() => {
-    const hash = window.location.hash;
-    if (hash) {
-      setTimeout(() => {
-        const el = document.querySelector(hash);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-      }, 100);
-    }
-  }, []);
   const stats = [
     { number: "200+", label: "Projects Completed", desc: "We've delivered innovative architectural solutions across residential and commercial sectors." },
     { number: "15+", label: "Years in Design", desc: "A track record of excellence and cutting-edge design innovation." },
@@ -43,7 +33,11 @@ export default function About() {
   ];
 
   const team = [
-    { name: "Gayathri", role: "Founder", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" }
+    { name: "Gayathri", role: "Founder", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" },
+    { name: "Arjun Mehta", role: "Lead Architect", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
+    { name: "Priya Nair", role: "Interior Designer", image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400" },
+    { name: "Rohan Das", role: "Civil Engineer", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=max&w=500&h=500&q=80" },
+
   ];
 
   return (
@@ -136,50 +130,6 @@ export default function About() {
                   </div>
                   <h4 className="text-xl font-semibold mb-1">{member.name}</h4>
                   <p className="text-foreground/60">{member.role}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section id="why-choose-us" className="py-24 bg-secondary/50 scroll-mt-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
-              <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Why Choose Us</h2>
-              <h3 className="text-4xl sm:text-5xl font-semibold">The Fusion Architech Difference</h3>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { icon: Star, title: "Proven Track Record", desc: "Over 200 completed projects across residential, commercial, and industrial sectors with a 98% client satisfaction rate." },
-                { icon: CheckCircle, title: "End-to-End Service", desc: "From concept and design to civil construction and interior finishing — we manage every stage under one roof." },
-                { icon: Handshake, title: "Transparent Pricing", desc: "Clear, itemised quotes with no hidden costs. Fixed-price packages for civil work ensure complete peace of mind." },
-                { icon: Star, title: "Quality Materials", desc: "We source and supply premium-grade construction materials, ensuring every build meets the highest durability standards." },
-                { icon: CheckCircle, title: "On-Time Delivery", desc: "Structured project timelines, regular progress updates, and a dedicated team ensure your project is delivered on schedule." },
-                { icon: Handshake, title: "Client-First Approach", desc: "Your vision drives everything. We listen carefully, collaborate closely, and adapt until the result exceeds your expectations." }
-              ].map((item, idx) => (
-                <div key={idx} className="bg-background rounded-2xl p-8 hover:shadow-lg transition-shadow">
-                  <item.icon className="w-10 h-10 text-primary mb-4" />
-                  <h4 className="text-xl font-semibold mb-3">{item.title}</h4>
-                  <p className="text-foreground/70 leading-relaxed">{item.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Partners Section */}
-        <section id="partners" className="py-24 bg-background scroll-mt-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
-              <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Our Partners</h2>
-              <h3 className="text-4xl sm:text-5xl font-semibold mb-4">Trusted Collaborators</h3>
-              <p className="text-foreground/60 text-lg max-w-2xl mx-auto">We work with industry-leading brands and suppliers to ensure every project benefits from the best materials, systems, and expertise available.</p>
-            </div>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
-              {["Asian Paints", "Saint-Gobain", "Kajaria", "Jaquar", "Havells", "Ultratech"].map((partner) => (
-                <div key={partner} className="flex items-center justify-center h-20 bg-secondary/50 rounded-xl px-4 hover:bg-secondary transition-colors">
-                  <span className="text-sm font-semibold text-foreground/60 text-center">{partner}</span>
                 </div>
               ))}
             </div>
