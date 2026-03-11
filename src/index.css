@@ -26,7 +26,7 @@
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
-  
+
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -36,25 +36,25 @@
 :root {
   --background: 39 33% 91%; /* #F1EBE0 */
   --foreground: 0 0% 20%; /* #333333 */
-  
-  --card: 40 33% 95%; 
+
+  --card: 40 33% 95%;
   --card-foreground: 0 0% 20%;
-  
+
   --popover: 39 33% 91%;
   --popover-foreground: 0 0% 20%;
-  
+
   --primary: 0 0% 20%;
   --primary-foreground: 39 33% 91%;
-  
+
   --secondary: 60 4% 91%; /* #E8E8E6 */
   --secondary-foreground: 0 0% 20%;
-  
+
   --muted: 40 20% 85%;
   --muted-foreground: 0 0% 40%;
-  
+
   --accent: 40 20% 85%;
   --accent-foreground: 0 0% 20%;
-  
+
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
@@ -63,6 +63,67 @@
   --ring: 0 0% 20%;
 
   --radius: 0.5rem;
+}
+
+.dark {
+  --background: 0 0% 10%; /* #1A1A1A */
+  --foreground: 39 33% 91%; /* #F1EBE0 */
+
+  --card: 0 0% 13%;
+  --card-foreground: 39 33% 91%;
+
+  --popover: 0 0% 10%;
+  --popover-foreground: 39 33% 91%;
+
+  --primary: 39 33% 91%;
+  --primary-foreground: 0 0% 10%;
+
+  --secondary: 0 0% 16%;
+  --secondary-foreground: 39 33% 91%;
+
+  --muted: 0 0% 18%;
+  --muted-foreground: 0 0% 60%;
+
+  --accent: 0 0% 18%;
+  --accent-foreground: 39 33% 91%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 0 0% 20%;
+  --input: 0 0% 20%;
+  --ring: 39 33% 80%;
+}
+
+/* Theme change animation via View Transitions API */
+::view-transition-old(root) {
+  animation: none;
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  animation: theme-reveal 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  z-index: 2;
+}
+
+@keyframes theme-reveal {
+  from {
+    clip-path: circle(
+      0% at var(--theme-toggle-x, 50%) var(--theme-toggle-y, 50%)
+    );
+  }
+  to {
+    clip-path: circle(
+      150% at var(--theme-toggle-x, 50%) var(--theme-toggle-y, 50%)
+    );
+  }
+}
+
+/* Smooth color transition fallback for browsers without View Transitions support */
+html {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 @layer base {
@@ -75,15 +136,20 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-display tracking-tight;
   }
-  
+
   /* Improved focus styles for keyboard navigation */
   *:focus-visible {
     @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
   }
-  
+
   button:focus-visible,
   a:focus-visible,
   input:focus-visible,
