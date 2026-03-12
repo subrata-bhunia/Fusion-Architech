@@ -7,39 +7,57 @@ import { Link } from "wouter";
 const partners = [
     {
         name: "Asian Paints",
+        abbr: "AP",
         category: "Paints & Coatings",
         desc: "India's leading paint manufacturer, providing premium interior and exterior coatings for all our projects.",
-        logo: "AP",
+        logoUrl: "https://cdn.brandfetch.io/idpfyylgMY/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1681823295183",
+        bg: "#E51837",
+        fg: "#ffffff",
     },
     {
         name: "Saint-Gobain",
+        abbr: "SG",
         category: "Glass & Building Materials",
         desc: "World-class glass, plasterboard, and insulation solutions that meet the highest performance standards.",
-        logo: "SG",
+        logoUrl: "https://cdn.brandfetch.io/idF7E-qR6-/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1667873606889",
+        bg: "#E85418",
+        fg: "#ffffff",
     },
     {
         name: "Kajaria",
+        abbr: "KJ",
         category: "Tiles & Surfaces",
         desc: "India's No.1 tile brand, supplying vitrified tiles, wall tiles, and sanitaryware for residential and commercial projects.",
-        logo: "KJ",
+        logoUrl: "https://cdn.brandfetch.io/id84jb-Wzd/theme/light/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1768309021180",
+        bg: "#003E8A",
+        fg: "#15508B",
     },
     {
         name: "Jaquar",
+        abbr: "JQ",
         category: "Bathware & Plumbing",
         desc: "Premium bathroom fittings, sanitaryware, and plumbing solutions that combine design with durability.",
-        logo: "JQ",
+        logoUrl: "https://www.jaquar.com/Themes/Jaquar2025/Content/images/logo.svg",
+        bg: "#1D3461",
+        fg: "#C9A84C",
     },
     {
         name: "Havells",
+        abbr: "HV",
         category: "Electrical Systems",
         desc: "Trusted electrical cables, switches, MCBs, and lighting systems used across all our builds.",
-        logo: "HV",
+        logoUrl: "https://cdn.brandfetch.io/idBQszssHV/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1772223501742",
+        bg: "#E52626",
+        fg: "#ffffff",
     },
     {
-        name: "Ultratech Cement",
+        name: "Ultratech",
+        abbr: "UC",
         category: "Cement & Concrete",
         desc: "India's largest cement company, supplying the structural backbone of our civil construction projects.",
-        logo: "UC",
+        logoUrl: "https://cdn.brandfetch.io/idGYgyL-86/theme/light/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1772487708368",
+        bg: "#F97316",
+        fg: "#ffffff",
     },
 ];
 
@@ -83,6 +101,38 @@ export default function Partners() {
                                 We partner with industry-leading brands and suppliers to ensure every project
                                 benefits from the best materials, systems, and expertise available in the market.
                             </p>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Logo Strip */}
+                <section className="py-12 bg-background border-b border-border/30">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <p className="text-center text-xs font-semibold tracking-widest text-foreground/40 uppercase mb-8">
+                            Trusted Brands We Work With
+                        </p>
+                        <div className="grid grid-cols-3 sm:grid-cols-6 gap-6 items-center">
+                            {partners.map((partner) => (
+                                <div key={partner.name} className="flex items-center justify-center h-12 grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100">
+                                    <img
+                                        src={partner.logoUrl}
+                                        alt={partner.name}
+                                        className="max-h-10 max-w-full object-contain"
+                                        onError={(e) => {
+                                            const target = e.currentTarget;
+                                            target.style.display = "none";
+                                            const fallback = target.nextElementSibling as HTMLElement;
+                                            if (fallback) fallback.style.display = "flex";
+                                        }}
+                                    />
+                                    <span
+                                        className="hidden text-xs font-bold w-12 h-12 rounded-xl items-center justify-center"
+                                        style={{ background: partner.bg, color: partner.fg }}
+                                    >
+                                        {partner.abbr}
+                                    </span>
+                                </div>
+                            ))}
                         </div>
                     </div>
                 </section>
@@ -131,8 +181,25 @@ export default function Partners() {
                                     className="bg-background rounded-2xl p-8 border border-border/40 hover:shadow-lg transition-shadow duration-300 flex flex-col gap-5"
                                 >
                                     <div className="flex items-center gap-4">
-                                        <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                                            <span className="text-primary font-bold text-lg">{partner.logo}</span>
+                                        <div className="w-16 h-16 rounded-xl border border-border/20 flex items-center justify-center shrink-0 p-2 shadow-sm bg-white">
+                                            <img
+                                                src={partner.logoUrl}
+                                                alt={`${partner.name} logo`}
+                                                className="w-full h-full object-contain"
+                                                style={{ background: partner.name == "Kajaria" && partner.bg as any }}
+                                                onError={(e) => {
+                                                    const target = e.currentTarget;
+                                                    target.style.display = "none";
+                                                    const fallback = target.nextElementSibling as HTMLElement;
+                                                    if (fallback) fallback.style.display = "flex";
+                                                }}
+                                            />
+                                            <span
+                                                className="hidden font-bold text-sm w-full h-full rounded-lg items-center justify-center"
+                                                style={{ background: partner.bg, color: partner.fg }}
+                                            >
+                                                {partner.abbr}
+                                            </span>
                                         </div>
                                         <div>
                                             <h4 className="text-xl font-semibold">{partner.name}</h4>
