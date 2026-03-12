@@ -5,7 +5,7 @@ export default function FloatingButtons() {
     <div className="fixed bottom-8 right-8 z-50 flex flex-col gap-4">
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/1234567890"
+        href="https://wa.me/918248894323"
         target="_blank"
         rel="noopener noreferrer"
         className="group relative flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
@@ -19,7 +19,7 @@ export default function FloatingButtons() {
 
       {/* Call Button */}
       <a
-        href="tel:+15551234567"
+        href="tel:+918248894323"
         className="group relative flex items-center justify-center w-14 h-14 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
         aria-label="Call us"
       >

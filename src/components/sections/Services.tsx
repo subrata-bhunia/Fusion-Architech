@@ -3,24 +3,39 @@ import { ArrowRight } from "lucide-react";
 export default function Services() {
   const services = [
     {
-      title: "Architectural Design",
-      desc: "Comprehensive architectural solutions from concept to execution for residential and commercial projects.",
+      title: "Designing",
+      desc: "End-to-end design services encompassing architectural planning, blueprints, and creative solutions.",
       img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "Urban Planning",
-      desc: "Strategic planning and design for sustainable, vibrant urban spaces and developments.",
-      img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800"
+      title: "Civil Work",
+      desc: "Comprehensive civil construction and engineering ensuring structural integrity and durability.",
+      img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "Interior Architecture",
-      desc: "Creative interior design solutions that optimize space and enhance user experience.",
+      title: "Interior Designing",
+      desc: "Creative interior design solutions that transform spaces into functional, refined environments.",
       img: "https://images.unsplash.com/photo-1544457070-4cd773b4d71e?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "3D Visualization",
-      desc: "Advanced rendering and visualization services to bring your architectural vision to life.",
-      img: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&q=80&w=800"
+      title: "Residential",
+      desc: "Custom residential design and construction built to match your lifestyle and aspirations.",
+      img: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      title: "Commercial",
+      desc: "Innovative commercial spaces designed for productivity, functionality, and brand expression.",
+      img: "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      title: "Industrial",
+      desc: "Efficient industrial facilities for manufacturing, logistics, and warehousing operations.",
+      img: "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      title: "Material Supply",
+      desc: "Premium quality construction materials sourced and supplied for all project requirements.",
+      img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=800"
     }
   ];
 
@@ -37,13 +52,13 @@ export default function Services() {
           </a>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {services.map((service, idx) => (
-            <a key={idx} href={`/services#${service.title.toLowerCase().replace(/ /g, '-').replace('3d', 'visualization')}`} className="group cursor-pointer block">
+            <a key={idx} href={`/services#${service.title.toLowerCase().replace(/ /g, '-')}`} className="group cursor-pointer block">
               <div className="aspect-square rounded-2xl overflow-hidden mb-6 relative">
-                <img 
-                  src={service.img} 
-                  alt={service.title} 
+                <img
+                  src={service.img}
+                  alt={service.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">

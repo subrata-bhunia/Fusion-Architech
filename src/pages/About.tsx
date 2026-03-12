@@ -6,6 +6,7 @@ import { usePageTitle } from "@/hooks/usePageTitle";
 
 export default function About() {
   usePageTitle("About Us - Our Story & Team");
+
   const stats = [
     { number: "200+", label: "Projects Completed", desc: "We've delivered innovative architectural solutions across residential and commercial sectors." },
     { number: "15+", label: "Years in Design", desc: "A track record of excellence and cutting-edge design innovation." },
@@ -32,16 +33,17 @@ export default function About() {
   ];
 
   const team = [
-    { name: "Sarah Johnson", role: "Principal Architect", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" },
-    { name: "Michael Chen", role: "Design Director", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" },
-    { name: "Emily Rodriguez", role: "Urban Planning Lead", image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400" },
-    { name: "David Thompson", role: "Interior Architect", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400" }
+    { name: "Gayathri", role: "Founder", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" },
+    { name: "Arjun Mehta", role: "Lead Architect", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
+    { name: "Priya Nair", role: "Interior Designer", image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400" },
+    { name: "Rohan Das", role: "Civil Engineer", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=max&w=500&h=500&q=80" },
+
   ];
 
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
-      <main id="main-content" className="flex-grow pt-20" tabIndex={-1}>
+      <main id="main-content" className="grow pt-20" tabIndex={-1}>
         {/* Hero Section */}
         <section className="relative py-24 bg-secondary/50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -59,8 +61,8 @@ export default function About() {
                 </p>
               </div>
               <div className="relative">
-                <img 
-                  src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200" 
+                <img
+                  src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200"
                   alt="Modern Architecture"
                   className="rounded-2xl shadow-2xl"
                 />
@@ -119,8 +121,8 @@ export default function About() {
               {team.map((member, idx) => (
                 <div key={idx} className="group cursor-pointer">
                   <div className="aspect-square rounded-2xl overflow-hidden mb-4 relative">
-                    <img 
-                      src={member.image} 
+                    <img
+                      src={member.image}
                       alt={member.name}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />

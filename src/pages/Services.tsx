@@ -1,7 +1,7 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Building2, Map, Paintbrush, Box, Ruler, Users, Lightbulb, FileText } from "lucide-react";
+import { ArrowRight, Building2, HardHat, Paintbrush, Home, Store, Factory, Package, Check } from "lucide-react";
 import { useEffect } from "react";
 import { usePageTitle } from "@/hooks/usePageTitle";
 
@@ -9,36 +9,36 @@ export default function Services() {
   usePageTitle("Our Services - Architecture & Design Solutions");
   const mainServices = [
     {
-      id: "architectural",
+      id: "designing",
       icon: Building2,
-      title: "Architectural Design",
-      desc: "Comprehensive architectural solutions from concept to execution for residential and commercial projects.",
-      features: ["Conceptual Design", "Schematic Design", "Design Development", "Construction Documents"],
+      title: "Designing",
+      desc: "End-to-end design services encompassing architectural planning, blueprints, and creative solutions tailored to your project goals.",
+      features: ["Conceptual Design", "Architectural Planning", "Blueprint Development", "Design Consultation"],
       image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800"
     },
     {
-      id: "urban",
-      icon: Map,
-      title: "Urban Planning",
-      desc: "Strategic planning and design for sustainable, vibrant urban spaces and developments.",
-      features: ["Master Planning", "Site Analysis", "Zoning Studies", "Community Planning"],
-      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800"
+      id: "civil-work",
+      icon: HardHat,
+      title: "Civil Work",
+      desc: "Comprehensive civil construction and engineering services ensuring structural integrity, safety, and durability for every project.",
+      features: ["Foundation & Structural Work", "Site Development", "Civil Engineering", "Quality Construction"],
+      image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800"
     },
     {
-      id: "interior",
+      id: "interior-designing",
       icon: Paintbrush,
-      title: "Interior Architecture",
-      desc: "Creative interior design solutions that optimize space and enhance user experience.",
-      features: ["Space Planning", "Material Selection", "Furniture Design", "Lighting Design"],
+      title: "Interior Designing",
+      desc: "Creative interior design solutions that transform spaces into functional, aesthetically refined environments.",
+      features: ["Space Planning", "Material & Finish Selection", "Furniture Design", "Lighting Design"],
       image: "https://images.unsplash.com/photo-1544457070-4cd773b4d71e?auto=format&fit=crop&q=80&w=800"
     },
     {
-      id: "visualization",
-      icon: Box,
-      title: "3D Visualization",
-      desc: "Advanced rendering and visualization services to bring your architectural vision to life.",
-      features: ["3D Modeling", "Photorealistic Rendering", "Virtual Tours", "Animation"],
-      image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&q=80&w=800"
+      id: "residential",
+      icon: Home,
+      title: "Residential",
+      desc: "Custom residential design and construction — from cozy homes to luxury villas — built to match your lifestyle and aspirations.",
+      features: ["Custom Home Design", "Renovation & Remodeling", "Space Optimization", "Smart Home Integration"],
+      image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800"
     }
   ];
 
@@ -57,31 +57,26 @@ export default function Services() {
 
   const additionalServices = [
     {
-      icon: Ruler,
-      title: "Project Management",
-      desc: "End-to-end project oversight ensuring timely delivery and budget adherence."
+      icon: Store,
+      title: "Commercial",
+      desc: "Innovative commercial spaces — offices, retail outlets, and hospitality venues — designed for productivity and brand identity."
     },
     {
-      icon: Users,
-      title: "Consultation Services",
-      desc: "Expert advice and guidance for your architectural needs and challenges."
+      icon: Factory,
+      title: "Industrial",
+      desc: "Efficient and functional industrial facilities for manufacturing, logistics, and warehousing operations."
     },
     {
-      icon: Lightbulb,
-      title: "Sustainable Design",
-      desc: "Eco-friendly solutions that minimize environmental impact and maximize efficiency."
-    },
-    {
-      icon: FileText,
-      title: "Feasibility Studies",
-      desc: "Comprehensive analysis to determine project viability and potential challenges."
+      icon: Package,
+      title: "Material Supply",
+      desc: "Premium quality construction materials sourced and supplied to match your project specifications and timelines."
     }
   ];
 
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
-      <main id="main-content" className="flex-grow pt-20" tabIndex={-1}>
+      <main id="main-content" className="grow pt-20" tabIndex={-1}>
         {/* Hero Section */}
         <section className="relative py-24 bg-secondary/50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,16 +132,98 @@ export default function Services() {
           </div>
         </section>
 
-        {/* Additional Services Grid */}
+        {/* Civil Work Pricing Section */}
         <section className="py-24 bg-secondary/50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-16">
+              <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Civil Work Pricing</h2>
+              <h3 className="text-4xl sm:text-5xl font-semibold mb-4">Choose Your Package</h3>
+              <p className="text-lg text-foreground/60">All prices are inclusive of GST. Select the plan that fits your project.</p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {[
+                {
+                  tier: "Silver",
+                  price: "2,200",
+                  features: ["Basic structural work", "Standard materials", "Foundation & RCC", "Brick & plastering", "Basic finishing"]
+                },
+                {
+                  tier: "Gold",
+                  price: "2,500",
+                  popular: true,
+                  features: ["Enhanced structural work", "Quality materials", "Foundation & RCC", "Brick & plastering", "Premium flooring", "Electrical & plumbing"]
+                },
+                {
+                  tier: "Platinum",
+                  price: "2,800",
+                  features: ["Superior structural work", "Premium materials", "Foundation & RCC", "Brick & plastering", "Luxury flooring", "Electrical & plumbing", "False ceiling"]
+                },
+                {
+                  tier: "Premium",
+                  price: "3,000",
+                  features: ["Top-tier structural work", "Finest materials", "Foundation & RCC", "Brick & plastering", "Designer flooring", "Electrical & plumbing", "False ceiling", "Modular kitchen"]
+                }
+              ].map((plan) => (
+                <div
+                  key={plan.tier}
+                  className={`relative flex flex-col rounded-2xl p-8 transition-shadow hover:shadow-xl ${plan.popular
+                      ? "bg-primary text-primary-foreground shadow-2xl scale-105"
+                      : "bg-background border border-border/60"
+                    }`}
+                >
+                  {plan.popular && (
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-foreground text-background text-xs font-bold tracking-widest uppercase px-4 py-1 rounded-full">
+                      Most Popular
+                    </span>
+                  )}
+                  <div className="mb-6">
+                    <h4 className={`text-xs font-bold tracking-widest uppercase mb-4 ${plan.popular ? "text-primary-foreground/70" : "text-foreground/50"
+                      }`}>{plan.tier}</h4>
+                    <div className="flex items-end gap-1">
+                      <span className={`text-4xl font-bold ${plan.popular ? "text-primary-foreground" : "text-foreground"
+                        }`}>₹{plan.price}</span>
+                      <span className={`text-sm mb-1 ${plan.popular ? "text-primary-foreground/70" : "text-foreground/50"
+                        }`}>/sq ft</span>
+                    </div>
+                    <p className={`text-xs mt-1 ${plan.popular ? "text-primary-foreground/60" : "text-foreground/40"
+                      }`}>Incl. GST</p>
+                  </div>
+                  <ul className="space-y-3 grow mb-8">
+                    {plan.features.map((feature) => (
+                      <li key={feature} className="flex items-start gap-3">
+                        <span className={`mt-0.5 shrink-0 w-4 h-4 rounded-full flex items-center justify-center ${plan.popular ? "bg-primary-foreground/20" : "bg-primary/10"
+                          }`}>
+                          <Check className={`w-2.5 h-2.5 ${plan.popular ? "text-primary-foreground" : "text-primary"
+                            }`} />
+                        </span>
+                        <span className={`text-sm ${plan.popular ? "text-primary-foreground/90" : "text-foreground/70"
+                          }`}>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <Button
+                    variant={plan.popular ? "secondary" : "outline"}
+                    className="w-full rounded-md"
+                  >
+                    Get a Quote
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Button>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Additional Services Grid */}
+        <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Additional Services</h2>
               <h3 className="text-4xl sm:text-5xl font-semibold">More Ways We Can Help</h3>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {additionalServices.map((service, idx) => (
-                <div key={idx} className="bg-background rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                <div key={idx} id={service.title.toLowerCase().replace(/ /g, '-')} className="bg-background rounded-2xl p-8 hover:shadow-lg transition-shadow scroll-mt-24">
                   <service.icon className="w-10 h-10 text-primary mb-4" />
                   <h4 className="text-xl font-semibold mb-3">{service.title}</h4>
                   <p className="text-foreground/70 leading-relaxed">{service.desc}</p>
