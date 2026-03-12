@@ -7,6 +7,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import FloatingButtons from "@/components/layout/FloatingButtons";
 import BackToTop from "@/components/layout/BackToTop";
 import SkipToContent from "@/components/layout/SkipToContent";
+import PageLoader from "@/components/layout/PageLoader";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Services from "@/pages/Services";
@@ -46,6 +47,7 @@ function App() {
     <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
       <QueryClientProvider client={queryClient}>
         <TooltipProvider>
+          <PageLoader />
           <SkipToContent />
           <Toaster />
           <FloatingButtons />
