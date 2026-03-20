@@ -19,7 +19,6 @@ import TermsOfService from "@/pages/TermsOfService";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
 import WhyChooseUs from "@/pages/WhyChooseUs";
-import Partners from "@/pages/Partners";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -36,7 +35,6 @@ function Router() {
       <Route path="/blog" component={Blog} />
       <Route path="/blog/:slug" component={BlogPost} />
       <Route path="/why-choose-us" component={WhyChooseUs} />
-      <Route path="/partners" component={Partners} />
       <Route component={NotFound} />
     </Switch>
   );

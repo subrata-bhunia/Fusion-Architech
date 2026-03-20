@@ -47,11 +47,6 @@ export default function Navbar() {
       title: "Why Choose Us",
       desc: "What sets Fusion Architech apart from the rest",
       href: "/why-choose-us"
-    },
-    {
-      title: "Partners",
-      desc: "Trusted brands and collaborators we work with",
-      href: "/partners"
     }
   ];
 

@@ -3,17 +3,63 @@ import Footer from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, Phone, MapPin, Clock, MessageCircle, ArrowRight, Instagram, Facebook, Youtube, Linkedin } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, MessageCircle, ArrowRight, Instagram, Facebook, Youtube, Linkedin, Loader2 } from "lucide-react";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { useState } from "react";
 
 export default function Contact() {
   usePageTitle("Contact Us - Get In Touch");
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [fields, setFields] = useState({
+    firstName: "", lastName: "", email: "", phone: "", service: "", message: "",
+  });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const set = (k: keyof typeof fields) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
+    setFields(f => ({ ...f, [k]: e.target.value }));
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSending(true);
+    setError(null);
+    try {
+      const emailBody = `
+New Contact Form Submission
+
+Name: ${fields.firstName} ${fields.lastName}
+Email: ${fields.email}
+Phone: ${fields.phone || "Not provided"}
+Service: ${fields.service || "Not specified"}
+
+Message:
+${fields.message}
+      `.trim();
+
+      const res = await fetch("https://69b86c4f0024e5f38db5.fra.appwrite.run", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          to: "s.bhunia1999@gmail.com",
+          subject: `New enquiry from ${fields.firstName} ${fields.lastName}`,
+          text: emailBody,
+        }),
+      });
+
+      if (res.ok) {
+        setSubmitted(true);
+        setFields({
+          firstName: "", lastName: "", email: "", phone: "", service: "", message: "",
+        });
+      } else {
+        const data = await res.json().catch(() => ({})) as { message?: string };
+        setError(data.message ?? "Something went wrong. Please try again.");
+      }
+    } catch {
+      setError("Network error. Please check your connection and try again.");
+    } finally {
+      setSending(false);
+    }
   };
 
   const socials = [
@@ -141,28 +187,30 @@ export default function Contact() {
                     <div className="grid grid-cols-2 gap-4 pt-2">
                       <div className="flex flex-col gap-1.5">
                         <label htmlFor="firstName" className="text-xs font-semibold tracking-wide text-foreground/50 uppercase">First Name</label>
-                        <Input id="firstName" placeholder="Priya" required className="bg-secondary/40 border-border/40 rounded-lg" />
+                        <Input id="firstName" placeholder="Priya" required value={fields.firstName} onChange={set("firstName")} className="bg-secondary/40 border-border/40 rounded-lg" />
                       </div>
                       <div className="flex flex-col gap-1.5">
                         <label htmlFor="lastName" className="text-xs font-semibold tracking-wide text-foreground/50 uppercase">Last Name</label>
-                        <Input id="lastName" placeholder="Sharma" required className="bg-secondary/40 border-border/40 rounded-lg" />
+                        <Input id="lastName" placeholder="Sharma" required value={fields.lastName} onChange={set("lastName")} className="bg-secondary/40 border-border/40 rounded-lg" />
                       </div>
                     </div>
 
                     <div className="flex flex-col gap-1.5">
                       <label htmlFor="email" className="text-xs font-semibold tracking-wide text-foreground/50 uppercase">Email</label>
-                      <Input id="email" type="email" placeholder="priya@example.com" required className="bg-secondary/40 border-border/40 rounded-lg" />
+                      <Input id="email" type="email" placeholder="priya@example.com" required value={fields.email} onChange={set("email")} className="bg-secondary/40 border-border/40 rounded-lg" />
                     </div>
 
                     <div className="flex flex-col gap-1.5">
                       <label htmlFor="phone" className="text-xs font-semibold tracking-wide text-foreground/50 uppercase">Phone</label>
-                      <Input id="phone" type="tel" placeholder="+91 98765 43210" className="bg-secondary/40 border-border/40 rounded-lg" />
+                      <Input id="phone" type="tel" placeholder="+91 98765 43210" value={fields.phone} onChange={set("phone")} className="bg-secondary/40 border-border/40 rounded-lg" />
                     </div>
 
                     <div className="flex flex-col gap-1.5">
                       <label htmlFor="service" className="text-xs font-semibold tracking-wide text-foreground/50 uppercase">Service Interested In</label>
                       <select
                         id="service"
+                        value={fields.service}
+                        onChange={set("service")}
                         className="w-full rounded-lg border border-border/40 bg-secondary/40 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
                       >
                         <option value="">Select a service…</option>
@@ -183,12 +231,20 @@ export default function Contact() {
                         placeholder="Tell us about your project, size, budget, timeline…"
                         rows={4}
                         required
+                        value={fields.message}
+                        onChange={set("message")}
                         className="bg-secondary/40 border-border/40 rounded-lg resize-none"
                       />
                     </div>
 
-                    <Button type="submit" size="lg" className="w-full rounded-lg gap-2">
-                      Send Message <ArrowRight className="w-4 h-4" />
+                    {error && (
+                      <p className="text-sm text-destructive bg-destructive/10 rounded-lg px-4 py-3">{error}</p>
+                    )}
+
+                    <Button type="submit" size="lg" className="w-full rounded-lg gap-2" disabled={sending}>
+                      {sending
+                        ? <><Loader2 className="w-4 h-4 animate-spin" /> Sending…</>
+                        : <>Send Message <ArrowRight className="w-4 h-4" /></>}
                     </Button>
                   </form>
                 )}
