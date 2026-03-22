@@ -94,7 +94,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20">
           <div className="shrink-0 flex items-center">
             <Link href="/" className="flex items-center gap-2">
-              <span className="text-xl font-bold text-foreground font-display">Fusion Architech</span>
+              <span className="text-2xl font-bold text-foreground font-brand">Fusion Architech</span>
             </Link>
           </div>
 

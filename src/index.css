@@ -421,7 +421,7 @@ html {
 }
 
 .page-loader-char {
-  font-family: var(--font-display, "Clash Display", sans-serif);
+  font-family: "Audiowide", sans-serif;
   font-size: clamp(2.4rem, 7.5vw, 4.5rem);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -569,5 +569,10 @@ html {
   textarea:focus-visible,
   select:focus-visible {
     @apply outline-none ring-2 ring-ring ring-offset-2;
+  }
+
+  /* Brand font for "Fusion Architech" */
+  .font-brand {
+    font-family: "Audiowide", sans-serif;
   }
 }
