@@ -70,6 +70,11 @@ export default function Services() {
       icon: Package,
       title: "Material Supply",
       desc: "Premium quality construction materials sourced and supplied to match your project specifications and timelines."
+    },
+    {
+      icon: Building2,
+      title: "Joint Venture",
+      desc: "Strategic partnership opportunities for collaborative development projects, land partnerships, and investment ventures."
     }
   ];
 
@@ -167,8 +172,8 @@ export default function Services() {
                 <div
                   key={plan.tier}
                   className={`relative flex flex-col rounded-2xl p-8 transition-shadow hover:shadow-xl ${plan.popular
-                      ? "bg-primary text-primary-foreground shadow-2xl scale-105"
-                      : "bg-background border border-border/60"
+                    ? "bg-primary text-primary-foreground shadow-2xl scale-105"
+                    : "bg-background border border-border/60"
                     }`}
                 >
                   {plan.popular && (
@@ -211,6 +216,98 @@ export default function Services() {
                 </div>
               ))}
             </div>
+
+            {/* Material Specifications Cards */}
+            <div className="mt-20">
+              <div className="text-center mb-12">
+                <h3 className="text-3xl sm:text-4xl font-semibold mb-4">Material Specifications</h3>
+                <p className="text-lg text-foreground/60 max-w-2xl mx-auto">Compare the quality of materials used across different packages</p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {[
+                  {
+                    tier: "Silver",
+                    materials: {
+                      "Bricks": "Country",
+                      "Cement": "OPC 33",
+                      "Steel": "Fe 415",
+                      "Paint": "Distemper",
+                      "Tiles": "Ceramic",
+                      "Wood": "Basic"
+                    }
+                  },
+                  {
+                    tier: "Gold",
+                    popular: true,
+                    materials: {
+                      "Bricks": "Wire-cut",
+                      "Cement": "OPC 43",
+                      "Steel": "Fe 500",
+                      "Paint": "Emulsion",
+                      "Tiles": "Vitrified",
+                      "Wood": "Engineered"
+                    }
+                  },
+                  {
+                    tier: "Platinum",
+                    materials: {
+                      "Bricks": "Fly ash / Blocks",
+                      "Cement": "OPC 53 / PPC",
+                      "Steel": "Fe 500D",
+                      "Paint": "Premium Emulsion",
+                      "Tiles": "Double Charge",
+                      "Wood": "Teak + Veneer"
+                    }
+                  },
+                  {
+                    tier: "Premium",
+                    materials: {
+                      "Bricks": "AAC / Hollow",
+                      "Cement": "RMC / Premium",
+                      "Steel": "Fe 550D+",
+                      "Paint": "Luxury Finish",
+                      "Tiles": "Marble / Imported",
+                      "Wood": "Burma Teak"
+                    }
+                  }
+                ].map((plan, idx) => (
+                  <div
+                    key={idx}
+                    className={`relative flex flex-col rounded-2xl p-6 transition-all hover:shadow-xl ${
+                      plan.popular
+                        ? "bg-primary/5 border-2 border-primary shadow-lg"
+                        : "bg-background border border-border/60"
+                    }`}
+                  >
+                    {plan.popular && (
+                      <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-md">
+                        Most Popular
+                      </span>
+                    )}
+
+                    <div className="mb-6 pb-4 border-b border-border/60">
+                      <h4 className={`text-2xl font-bold ${plan.popular ? 'text-primary' : 'text-foreground'}`}>
+                        {plan.tier}
+                      </h4>
+                    </div>
+
+                    <div className="space-y-4 grow">
+                      {Object.entries(plan.materials).map(([category, material], mIdx) => (
+                        <div key={mIdx} className="space-y-1">
+                          <div className="text-xs font-semibold text-foreground/50 uppercase tracking-wide">
+                            {category}
+                          </div>
+                          <div className={`text-sm font-medium ${plan.popular ? 'text-foreground' : 'text-foreground/80'}`}>
+                            {material}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
@@ -221,7 +318,7 @@ export default function Services() {
               <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">Additional Services</h2>
               <h3 className="text-4xl sm:text-5xl font-semibold">More Ways We Can Help</h3>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {additionalServices.map((service, idx) => (
                 <div key={idx} id={service.title.toLowerCase().replace(/ /g, '-')} className="bg-background rounded-2xl p-8 hover:shadow-lg transition-shadow scroll-mt-24">
                   <service.icon className="w-10 h-10 text-primary mb-4" />

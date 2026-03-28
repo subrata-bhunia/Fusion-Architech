@@ -85,6 +85,11 @@ export default function Navbar() {
       title: "Material Supply",
       desc: "Premium construction materials for every project",
       href: "/services#material-supply"
+    },
+    {
+      title: "Joint Venture",
+      desc: "Strategic partnerships and investment opportunities",
+      href: "/services#joint-venture"
     }
   ];
 

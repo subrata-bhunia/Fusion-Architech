@@ -36,6 +36,11 @@ export default function Services() {
       title: "Material Supply",
       desc: "Premium quality construction materials sourced and supplied for all project requirements.",
       img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      title: "Joint Venture",
+      desc: "Strategic partnerships for collaborative development projects and investment opportunities.",
+      img: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800"
     }
   ];
 
