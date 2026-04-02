@@ -20,8 +20,8 @@ export default function Hero() {
         <video
           autoPlay
           loop
-          muted
           playsInline
+          muted
           className={`w-full h-full object-cover transition-opacity duration-500 ${bgVideoLoaded ? 'opacity-100' : 'opacity-0'}`}
           onLoadedData={() => setBgVideoLoaded(true)}
         >
@@ -39,8 +39,8 @@ export default function Hero() {
               Premium Architectural Design & Innovation
             </div>
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-foreground leading-[1.1] mb-6 animate-fade-in-up">
-              Design Meets <br />
-              <span className="text-foreground/70">Innovation. <br />Build Better Spaces.</span>
+              Designing Spaces. <br />
+              <span className="text-foreground/70">Creating Experiences.</span>
             </h1>
             <p className="text-lg sm:text-xl text-foreground/80 mb-8 max-w-lg leading-relaxed animate-fade-in-up">
               We specialize in creating cutting-edge architectural solutions that blend functionality with contemporary aesthetics.

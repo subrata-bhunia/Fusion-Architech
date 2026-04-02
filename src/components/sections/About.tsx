@@ -4,7 +4,7 @@ import { Link } from "wouter";
 export default function About() {
   const stats = [
     { number: "200+", label: "Projects Completed", desc: "We've delivered innovative architectural solutions across residential and commercial sectors." },
-    { number: "15+", label: "Years in Design", desc: "A track record of excellence and cutting-edge design innovation." },
+    { number: "8+", label: "Years of Excellence", desc: "Established in 2017, bringing together global architectural ideas and modern design thinking." },
     { number: "98%", label: "Client Satisfaction", desc: "Trusted by our clients for delivering beyond expectations." },
   ];
 
@@ -16,10 +16,10 @@ export default function About() {
             <h2 className="text-sm font-semibold tracking-widest text-foreground/60 uppercase mb-3">About Us</h2>
             <h3 className="text-4xl sm:text-5xl font-semibold mb-6">Where Architecture Meets Innovation.</h3>
             <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-              At Fusion Architech, we believe that great architecture is more than aesthetics—it's about creating spaces that inspire, function beautifully, and stand the test of time. Our team of visionary architects and designers combines cutting-edge technology with timeless design principles.
+              Fusion Architect established in the year 2017 was created with a vision to bring together global architectural ideas and modern design thinking. With professional exposure and experience gained from projects in China and Sri Lanka, the firm blends international design standards with local functionality and culture.
             </p>
             <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
-              We specialize in creating innovative solutions that balance form and function, delivering projects that exceed expectations and transform how people live and work.
+              At Fusion Architect, we believe architecture is not just about buildings — it is about creating spaces that inspire, function beautifully, and stand the test of time. Our design philosophy focuses on innovation, sustainability, and thoughtful planning, ensuring that every project reflects the client's vision while maintaining strong architectural identity.
             </p>
             <Link href="/about">
               <Button variant="secondary" size="lg" className="rounded-md">

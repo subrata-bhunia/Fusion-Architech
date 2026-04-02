@@ -47,11 +47,6 @@ export default function Navbar() {
       title: "Why Choose Us",
       desc: "What sets Fusion Architech apart from the rest",
       href: "/why-choose-us"
-    },
-    {
-      title: "Partners",
-      desc: "Trusted brands and collaborators we work with",
-      href: "/partners"
     }
   ];
 
@@ -90,6 +85,11 @@ export default function Navbar() {
       title: "Material Supply",
       desc: "Premium construction materials for every project",
       href: "/services#material-supply"
+    },
+    {
+      title: "Joint Venture",
+      desc: "Strategic partnerships and investment opportunities",
+      href: "/services#joint-venture"
     }
   ];
 
@@ -99,7 +99,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20">
           <div className="shrink-0 flex items-center">
             <Link href="/" className="flex items-center gap-2">
-              <span className="text-xl font-bold text-foreground font-display">Fusion Architech</span>
+              <span className="text-2xl font-bold text-foreground font-brand">Fusion Architech</span>
             </Link>
           </div>
 

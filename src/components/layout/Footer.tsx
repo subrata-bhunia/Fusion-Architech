@@ -57,7 +57,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="lg:col-span-1">
-            <h3 className="text-xl font-bold text-foreground font-display mb-6">Fusion Architech</h3>
+            <h3 className="text-xl font-bold text-foreground font-brand mb-6">Fusion Architech</h3>
             <p className="text-foreground/70 text-sm leading-relaxed max-w-xs mb-8">
               Innovative architectural solutions that blend creativity, functionality, and sustainability.
             </p>
